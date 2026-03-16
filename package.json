@@ -1,0 +1,17 @@
+{
+  "name": "tree-sitter-masm",
+  "version": "0.1.0",
+  "description": "Miden Assembly grammar for tree-sitter",
+  "license": "MIT",
+  "main": "bindings/node",
+  "tree-sitter": [
+    {
+      "scope": "source.masm",
+      "file-types": ["masm"],
+      "injection-regex": "masm"
+    }
+  ],
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.0"
+  }
+}
